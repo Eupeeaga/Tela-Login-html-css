@@ -95,6 +95,7 @@ body {
     font-weight: 600;
     box-shadow: 0 0 10px rgba(0, 0, 0, .1);
     margin-top: 20px;
+    transition: all 0.3s ease;
 }
 
 .Login:hover {
@@ -102,6 +103,11 @@ body {
     border: 2px solid rgba(255, 255, 255, .2);
     color: #fff;
     transition: 0.5s;
+    transform: scale(1.03);
+}
+
+.Login:focus {
+    box-shadow: 0 0 5px #8f94fb;
 }
 
 .register-link {
